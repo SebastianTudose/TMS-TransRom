@@ -54,4 +54,3 @@ Erori: 400 (JSON invalid), 401 (cont lipsă), 403 (rol/cont inactiv), 404 (inexi
 
 Etichete Git sugerate: `sprint-1`, `sprint-2` (codul din arhiva `tms-domain.zip`), `sprint-3`, `sprint-4`.
 
-> Notă: testele REST (Sprint 4) și migrarea la Spring Boot nu au fost rulate la predare (Maven Central inaccesibil în mediul de dezvoltare); rulați `mvn test` la prima utilizare. Testele de persistență din Sprint 3 nu au fost rulate pe Hibernate/H2 la momentul predării (Maven Central inaccesibil); rulați `mvn test` la prima utilizare.
