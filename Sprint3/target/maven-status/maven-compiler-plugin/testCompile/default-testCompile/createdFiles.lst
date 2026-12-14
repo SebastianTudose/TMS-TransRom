@@ -1,0 +1,14 @@
+tms/service/FacturareWorkflowServiceTest.class
+tms/service/ValidationServiceTest.class
+tms/support/PersistentData.class
+tms/persistence/JpaBonusRepositoryTest.class
+tms/domain/SupportServicesTest.class
+tms/support/TestData.class
+tms/service/RutaWorkflowServiceTest.class
+tms/domain/BeanValidationRulesTest.class
+tms/service/CalculServiceTest.class
+tms/persistence/UtilizatorAuditSecventaTest.class
+tms/persistence/RutaFacturaPersistenceTest.class
+tms/persistence/PersistenceTestBase.class
+tms/persistence/ClientCamionRepositoryTest.class
+tms/service/AdministrareSiRaportareTest.class

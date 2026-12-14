@@ -1,0 +1,14 @@
+/Users/sebi/Documents/DAM_GITHUB/TMS-TransRom/Sprint3/src/test/java/tms/domain/BeanValidationRulesTest.java
+/Users/sebi/Documents/DAM_GITHUB/TMS-TransRom/Sprint3/src/test/java/tms/domain/SupportServicesTest.java
+/Users/sebi/Documents/DAM_GITHUB/TMS-TransRom/Sprint3/src/test/java/tms/persistence/ClientCamionRepositoryTest.java
+/Users/sebi/Documents/DAM_GITHUB/TMS-TransRom/Sprint3/src/test/java/tms/persistence/JpaBonusRepositoryTest.java
+/Users/sebi/Documents/DAM_GITHUB/TMS-TransRom/Sprint3/src/test/java/tms/persistence/PersistenceTestBase.java
+/Users/sebi/Documents/DAM_GITHUB/TMS-TransRom/Sprint3/src/test/java/tms/persistence/RutaFacturaPersistenceTest.java
+/Users/sebi/Documents/DAM_GITHUB/TMS-TransRom/Sprint3/src/test/java/tms/persistence/UtilizatorAuditSecventaTest.java
+/Users/sebi/Documents/DAM_GITHUB/TMS-TransRom/Sprint3/src/test/java/tms/service/AdministrareSiRaportareTest.java
+/Users/sebi/Documents/DAM_GITHUB/TMS-TransRom/Sprint3/src/test/java/tms/service/CalculServiceTest.java
+/Users/sebi/Documents/DAM_GITHUB/TMS-TransRom/Sprint3/src/test/java/tms/service/FacturareWorkflowServiceTest.java
+/Users/sebi/Documents/DAM_GITHUB/TMS-TransRom/Sprint3/src/test/java/tms/service/RutaWorkflowServiceTest.java
+/Users/sebi/Documents/DAM_GITHUB/TMS-TransRom/Sprint3/src/test/java/tms/service/ValidationServiceTest.java
+/Users/sebi/Documents/DAM_GITHUB/TMS-TransRom/Sprint3/src/test/java/tms/support/PersistentData.java
+/Users/sebi/Documents/DAM_GITHUB/TMS-TransRom/Sprint3/src/test/java/tms/support/TestData.java

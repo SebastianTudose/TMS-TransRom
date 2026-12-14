@@ -1,0 +1,24 @@
+-------------------------------------------------------------------------------
+Test set: tms.persistence.RutaFacturaPersistenceTest
+-------------------------------------------------------------------------------
+Tests run: 10, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 12.85 s <<< FAILURE! -- in tms.persistence.RutaFacturaPersistenceTest
+tms.persistence.RutaFacturaPersistenceTest.facturaSePersistaCuLiniileSiTotalulCalculatDeListener -- Time elapsed: 0.144 s <<< ERROR!
+tms.domain.exception.BusinessRuleException: RB-17: Data scadenței trebuie să fie cel puțin egală cu data emiterii
+	at tms.service.validation.ValidationServiceImpl.arunca(ValidationServiceImpl.java:42)
+	at tms.service.validation.ValidationServiceImpl.valideazaFactura(ValidationServiceImpl.java:96)
+	at tms.service.workflow.FacturareWorkflowServiceImpl.emiteFactura(FacturareWorkflowServiceImpl.java:69)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:359)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.invokeJoinpoint(ReflectiveMethodInvocation.java:196)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:163)
+	at org.springframework.transaction.interceptor.TransactionAspectSupport.invokeWithinTransaction(TransactionAspectSupport.java:380)
+	at org.springframework.transaction.interceptor.TransactionInterceptor.invoke(TransactionInterceptor.java:119)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.aop.framework.JdkDynamicAopProxy.invoke(JdkDynamicAopProxy.java:223)
+	at jdk.proxy2/jdk.proxy2.$Proxy136.emiteFactura(Unknown Source)
+	at tms.persistence.RutaFacturaPersistenceTest.facturaSePersistaCuLiniileSiTotalulCalculatDeListener(RutaFacturaPersistenceTest.java:136)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
